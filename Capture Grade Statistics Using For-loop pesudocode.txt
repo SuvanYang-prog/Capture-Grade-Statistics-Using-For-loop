@@ -1,0 +1,18 @@
+Start
+Initialize an array to store 10 grades
+Initialize variables: sum = 0, max = -∞, min = ∞
+
+For i from 0 to 9:
+    Prompt user to enter a floating-point grade
+    Validate input is a number between 0 and 100
+    If valid:
+        Store grade in array
+        Add grade to sum
+        If grade > max, update max
+        If grade < min, update min
+    Else:
+        Show error and repeat input for that index
+
+Calculate average = sum / 10
+Display average, max, and min
+End
